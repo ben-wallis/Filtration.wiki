@@ -12,6 +12,9 @@ This page contains information relevant to creators of item filter scripts who w
 #### Sections
 Sections are a Filtration specific feature that represent breaks or bookmarks within a script. They are represented by a line starting with `# Section:` and cannot be longer than a single line. Any other comments in between Show and Hide blocks are ignored, which will result in loss of comments for existing scripts with section comments not created by Filtration.
 
+#### Themes
+Filtration supports Themes via the use of "Theme Component Tags" on colour Block Items. For more details of Themes and how to enable them in your scripts check out the [Themes](https://github.com/ben-wallis/Filtration/wiki/Themes) wiki page.
+
 #### Block Groups
 Block Groups are a powerful tool to allow users of your script to quickly toggle the Show/Hide status of multiple blocks at the same time, in a hierarchical fashion. Block Groups are denoted by a comment after the Show/Hide line, and can be nested by using `-` as a separator.
 
