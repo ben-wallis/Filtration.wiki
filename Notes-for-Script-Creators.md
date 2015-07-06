@@ -16,6 +16,7 @@ Sections are a Filtration specific feature that represent breaks or bookmarks wi
 Disabled blocks are blocks that are saved in a filter file but won't be used in game (due to being commented out). Filtration implements Disabled Blocks by wrapping them in two special lines - `#Disabled Block Start` and `#Disabled Block End`. For example:
 
     #Disabled Block Start
+    # This is a disabled block
     #Show
     #    ItemLevel > 10
     #    DropLevel < 15
