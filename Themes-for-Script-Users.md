@@ -1,4 +1,4 @@
-To use Themes in Filtration you first need a filter script that supports Themes. This should be noted by the script creator. For more information on how to enable a script for Themes see Themes for Script Creators.
+To use Themes in Filtration you first need a filter script that supports Themes. This should be noted by the script creator. For more information on how to enable a script for Themes see the  [Themes for Script Creators](https://github.com/ben-wallis/Filtration/wiki/Themes-for-Script-Creators) wiki page.
 
 ## Applying a Theme
 
