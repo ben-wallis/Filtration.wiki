@@ -14,9 +14,9 @@ This will then prompt you to select the Theme file. The theme is then loaded and
 
 ## Creating a Theme
 
-If the Create Theme button in Filtration is clicked when a script that supports Themes is open, the a new Theme will be created in the Theme Editor, with the default colours for each theme tag (loaded from the Master Theme).
+If the Create Theme button in Filtration is clicked when a script that supports Themes is open, the a new Theme will be created in the Theme Editor, with the default colours for each theme tag (loaded from the Master Theme). Note that in the below screenshot the "Usages: 0" text on each Theme Component should not be visible (it should only show when editing a Master Theme). This will be fixed in the next release.
 
-![Theme Editor](http://i.imgur.com/wIZNqEw.png)
+![Theme Editor](http://i.imgur.com/FJWJknO.png)
 
 ### Using the Theme Editor
 
