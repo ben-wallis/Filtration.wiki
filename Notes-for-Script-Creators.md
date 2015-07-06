@@ -12,6 +12,18 @@ This page contains information relevant to creators of item filter scripts who w
 #### Sections
 Sections are a Filtration specific feature that represent breaks or bookmarks within a script. They are represented by a line starting with `# Section:` and cannot be longer than a single line. Any other comments in between Show and Hide blocks are ignored, which will result in loss of comments for existing scripts with section comments not created by Filtration.
 
+#### Disabled Blocks
+Disabled blocks are blocks that are saved in a filter file but won't be used in game (due to being commented out). Filtration implements Disabled Blocks by wrapping them in two special lines - `#Disabled Block Start` and `#Disabled Block End`. For example:
+
+    #Disabled Block Start
+    #Show
+    #    ItemLevel > 10
+    #    DropLevel < 15
+    #    SetBackgroundColor 255 0 255
+    #Disabled Block End
+
+These blocks can then be enabled/disabled from within Filtration by clicking the relevant buttons on the ribbon menu.
+
 #### Themes
 Filtration supports Themes via the use of "Theme Component Tags" on colour Block Items. For more details of Themes and how to enable them in your scripts check out the [Themes](https://github.com/ben-wallis/Filtration/wiki/Themes) wiki page.
 
