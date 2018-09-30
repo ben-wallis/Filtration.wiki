@@ -1,5 +1,7 @@
 ## Notes for Script Creators
 
+## This page is out of date and needs updating
+
 This page contains information relevant to creators of item filter scripts who want users of their script to be able to fully leverage the power of Filtration.
 
 
