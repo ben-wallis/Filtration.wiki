@@ -51,6 +51,12 @@ The above blocks will result in 5 unique BlockGroups being created - Gear, Progr
 
 ![](http://i.imgur.com/TKvCSoD.png)
 
+_Important Note_: In order for BlockGroups to appear properly in Filtration the script file must include `# EnableBlockGroups` line somewhere in the script header like so:
+
+    # Script edited with Filtration - https://github.com/ben-wallis/Filtration
+    # EnableBlockGroups
+    # Sai's Custom Strict Filter for Mapping. Made with Filtration v1.1.0
+
 ##### Advanced Block Groups
 
 Filtration also supports "Advanced" Block Groups - these are Block Groups that should generally not have their Show/Hide status modified by users, but are provided for Advanced users who may wish to make use of them. If you include Advanced Block Groups in your script, you should explain their purpose in your Script Description.
